@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politika privatnosti · Autoškola: Vozački testovi</title>
+  <meta name="description" content="Politika privatnosti Android aplikacije Autoškola: Vozački testovi. Aplikacija ne prikuplja lične podatke.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <style>
+    :root {
+      --bg: #f6f2ea;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e7dfd0;
+      --accent: #2f5bea;
+      --accent-soft: #e8eefe;
+      --ok: #22a06b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12161f;
+        --surface: #1c2333;
+        --text: #e8ecf4;
+        --muted: #a3adbf;
+        --border: #2b3447;
+        --accent: #8eaaff;
+        --accent-soft: #24304d;
+        --ok: #5fd49c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+    header img { width: 64px; height: 64px; border-radius: 14px; box-shadow: 0 6px 14px rgba(15, 23, 42, .22); }
+    h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; }
+    .app { color: var(--muted); margin: 2px 0 0; font-size: .95rem; }
+    .meta { color: var(--muted); font-size: .9rem; margin: 16px 0 24px; }
+    .summary {
+      background: var(--accent-soft);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 28px;
+    }
+    .summary ul { margin: 8px 0 0; padding-left: 0; list-style: none; }
+    .summary li { padding-left: 28px; position: relative; margin: 6px 0; }
+    .summary li::before { content: "✓"; position: absolute; left: 4px; color: var(--ok); font-weight: 700; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 6px 22px 10px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 1.15rem; margin: 18px 0 6px; }
+    h3 { font-size: 1rem; margin: 16px 0 4px; }
+    p, li { color: var(--text); }
+    ul { padding-left: 22px; }
+    a { color: var(--accent); }
+    .lang { display: flex; gap: 12px; margin: 0 0 8px; font-size: .95rem; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0 24px; }
+    footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 32px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Ikonica aplikacije Autoškola">
+    <div>
+      <h1>Politika privatnosti</h1>
+      <p class="app">Autoškola: Vozački testovi (Android, <code>ba.autoskolabih.app</code>)</p>
+    </div>
+  </header>
+  <nav class="lang"><a href="#bs">Bosanski</a> · <a href="#en">English</a></nav>
+  <p class="meta">Na snazi od 25. decembra 2026.</p>
+
+  <div id="bs">
+    <div class="summary">
+      <strong>Ukratko</strong>
+      <ul>
+        <li>Aplikacija ne prikuplja, ne šalje i ne prodaje nikakve lične podatke.</li>
+        <li>Nema registracije, korisničkih računa, reklama ni analitike.</li>
+        <li>Tvoj napredak se čuva samo na tvom uređaju i možeš ga obrisati u svakom trenutku.</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2>1. Ko smo</h2>
+      <p>Aplikaciju „Autoškola: Vozački testovi“ (u daljem tekstu: aplikacija) razvija i objavljuje nezavisni developer. Aplikacija služi za učenje i vježbu za teorijski dio vozačkog ispita za kategoriju B u Bosni i Hercegovini.</p>
+      <p>Aplikacija nije zvanična aplikacija i nije povezana ni s jednim ministarstvom, državnim organom ni autoškolom. Pitanja su preuzeta iz javno objavljenog Kataloga testovnih pitanja Ministarstva komunikacija i prometa BiH.</p>
+    </section>
+
+    <section>
+      <h2>2. Podaci koji ostaju na tvom uređaju</h2>
+      <p>Da bi učenje radilo, aplikacija na tvom uređaju čuva:</p>
+      <ul>
+        <li>tvoje odgovore na pitanja i statistiku učenja (npr. koja su pitanja savladana),</li>
+        <li>rezultate simulacija ispita,</li>
+        <li>postavke aplikacije (svijetla ili tamna tema, da li je vodič kroz aplikaciju već prikazan).</li>
+      </ul>
+      <p>Ovi podaci se čuvaju <strong>isključivo lokalno, u memoriji aplikacije na tvom uređaju</strong>. Ne šalju se nama ni bilo kome drugom i mi im nemamo pristup. Ne sadrže tvoje ime, email, broj telefona, lokaciju ni bilo koji drugi podatak po kojem se možeš identifikovati.</p>
+      <p>Ako je na tvom uređaju uključena Android sigurnosna kopija (backup), sistem Android može ove podatke uključiti u kopiju na tvom Google računu, prema Googleovim pravilima. Mi ni toj kopiji nemamo pristup.</p>
+    </section>
+
+    <section>
+      <h2>3. Šta ne prikupljamo</h2>
+      <p>Aplikacija ne prikuplja i ne dijeli:</p>
+      <ul>
+        <li>lične podatke (ime, email, broj telefona, adresu),</li>
+        <li>lokaciju, kontakte, fotografije ni datoteke,</li>
+        <li>identifikatore uređaja ili reklamne identifikatore,</li>
+        <li>podatke o korištenju aplikacije (nema analitike ni praćenja),</li>
+        <li>podatke za reklame (aplikacija nema reklama).</li>
+      </ul>
+      <p>Aplikacija ne koristi usluge trećih strana koje bi prikupljale podatke o tebi.</p>
+    </section>
+
+    <section>
+      <h2>4. Linkovi prema drugim stranicama</h2>
+      <p>Aplikacija sadrži linkove, npr. na stranicu ministarstva na kojoj je objavljen katalog pitanja ili na stranicu aplikacije na Google Playu. Takvi linkovi se otvaraju u tvom pregledniku ili u Play Store aplikaciji, i na njih se primjenjuju pravila privatnosti tih stranica.</p>
+    </section>
+
+    <section>
+      <h2>5. Povratne informacije</h2>
+      <p>Ako nam se javiš (npr. s prijavom greške u pitanju ili prijedlogom), dobijamo samo ono što nam sam pošalješ, uključujući kontakt s kojeg pišeš. Te podatke koristimo isključivo da odgovorimo i popravimo aplikaciju, ne dijelimo ih s drugima i brišemo ih na tvoj zahtjev.</p>
+    </section>
+
+    <section>
+      <h2>6. Čuvanje i brisanje podataka</h2>
+      <p>Podaci na uređaju čuvaju se dok ih ne obrišeš. Možeš ih obrisati:</p>
+      <ul>
+        <li>u aplikaciji: <em>Više → Obriši napredak</em>,</li>
+        <li>brisanjem podataka aplikacije u postavkama Androida, ili</li>
+        <li>deinstalacijom aplikacije.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Djeca</h2>
+      <p>Aplikacija je namijenjena kandidatima za vozački ispit i nije usmjerena na djecu mlađu od 13 godina. Aplikacija ni od koga, pa ni od djece, ne prikuplja lične podatke.</p>
+    </section>
+
+    <section>
+      <h2>8. Izmjene politike</h2>
+      <p>Ako se način na koji aplikacija koristi podatke promijeni, ažurirat ćemo ovu stranicu i datum na njenom vrhu prije nego što izmjena stupi na snagu.</p>
+    </section>
+
+    <section>
+      <h2>9. Kontakt</h2>
+      <p>Pitanja o privatnosti ili ovoj politici možeš poslati putem stranice za upite:<br>
+        <a href="https://github.com/dariosarkanovic/autoskola-privacy/issues">github.com/dariosarkanovic/autoskola-privacy/issues</a></p>
+    </section>
+  </div>
+
+  <hr>
+
+  <div id="en" lang="en">
+    <h2>Privacy Policy (English)</h2>
+    <p class="meta">Effective December 25, 2026.</p>
+    <section>
+      <h3>Summary</h3>
+      <p>“Autoškola: Vozački testovi” is an independent Android app for practising the theory part of the category B driving test in Bosnia and Herzegovina. It is not an official app and is not affiliated with any ministry, government body or driving school.</p>
+      <h3>Data stored on your device</h3>
+      <p>The app stores your answers, learning statistics, exam simulation results and app settings (theme, whether the guide was shown) <strong>only locally on your device</strong>. This data is never sent to us or to anyone else, and it does not identify you. If Android backup is enabled on your device, Android may include this data in a backup to your Google account under Google’s terms; we have no access to it.</p>
+      <h3>Data we do not collect</h3>
+      <p>The app does not collect or share personal information, location, contacts, files, device or advertising identifiers, or usage analytics. It has no ads, no accounts and no third-party tracking services.</p>
+      <h3>Links</h3>
+      <p>Links (e.g. to the ministry website or Google Play) open in your browser or the Play Store app and are subject to those sites’ privacy policies.</p>
+      <h3>Feedback</h3>
+      <p>If you contact us, we only receive what you send us, use it solely to reply and improve the app, and delete it on request.</p>
+      <h3>Retention and deletion</h3>
+      <p>Data stays on your device until you delete it via <em>Više → Obriši napredak</em> (More → Delete progress), by clearing the app’s data in Android settings, or by uninstalling the app.</p>
+      <h3>Children</h3>
+      <p>The app is intended for driving test candidates and is not directed at children under 13. It collects no personal data from anyone.</p>
+      <h3>Changes</h3>
+      <p>If this changes, we will update this page and the date above before the change takes effect.</p>
+      <h3>Contact</h3>
+      <p><a href="https://github.com/dariosarkanovic/autoskola-privacy/issues">github.com/dariosarkanovic/autoskola-privacy/issues</a></p>
+    </section>
+  </div>
+
+  <footer>Autoškola: Vozački testovi · Politika privatnosti</footer>
+</main>
+</body>
+</html>
